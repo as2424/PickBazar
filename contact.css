@@ -1,0 +1,213 @@
+.navbar{
+    background-color: white;
+}
+.contact-container{
+    background-color: whitesmoke;
+    padding: 50px 100px;
+    display: flex;
+    justify-content: center;
+    
+}
+.contact-container .main-contact-detail{
+    width: 90%;
+    display: flex;
+    gap: 20px;
+}
+.contact-container .left-contact-detail{
+    width: 25%;
+    background-color: white;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 5px;
+}
+.contact-container .right-contact-detail{
+    width: 75%;
+    background-color: white;
+    padding: 0px 30px;
+    border-radius: 5px;
+}
+.contact-container .left-contact-detail img{
+    width: 300px;
+}
+.contact-container .left-contact-detail .detail-text h4{
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+.contact-container .left-contact-detail .detail-text p{
+    font-size: 14px;
+    font-weight: normal;
+    margin-bottom: 16px;
+    color: #6B7280;
+}
+.contact-container .left-contact-detail .detail-text .website-link{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.contact-container .left-contact-detail .detail-text .website-link a{
+    font-size: 14px;
+    font-weight: bold;
+    color: #009F7F;
+    text-decoration: none;
+}
+.left-contact-detail .detail-text .website-link a:hover{
+    text-decoration: underline;
+}
+.left-contact-detail .detail-text .social-media-icons{
+    display: flex;
+    gap: 20px;
+}
+.left-contact-detail .detail-text .social-media-icons img{
+    width: 16px;
+}
+
+.right-contact-detail form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: #333333;
+    font-size: 14px;
+    font-weight: bold;
+}
+.name-email {
+    display: flex;
+    gap: 20px;
+}
+.field {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 20px;
+}
+
+form #Subject{
+    resize: none;
+}
+.right-contact-detail form input, .right-contact-detail form textarea{
+    padding: 10px;
+    border: 1px solid #D1D5DB;
+    border-radius: 5px;
+    font-size: 14px;
+}
+.btn-submit{
+    width: 100px;
+    padding: 12px;
+    background-color: #009F7F;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+.btn-submit:hover, .btn-submit:focus{
+    background-color: #007A66;
+}
+
+
+footer{
+    background-color: white;
+
+}
+.footer-container{
+    padding: 80px 60px;
+}
+.footer-main{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    /* border: 1px solid #E5E7EB; */
+}
+.left-side-footer{
+    width: 20%;
+    /* margin-right: 10%; */
+}
+
+.left-side-footer img{
+    width: 150px;
+}
+.left-side-footer p{
+    font-size: 14px;
+    color: #1f2937;
+    margin-top: 20px;
+}
+
+.left-side-footer .social-media-icons{
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+.left-side-footer .social-media-icons img{
+    width: 20px;
+    
+}
+.left-side-footer .social-media-icons img:hover{
+        filter: brightness(0) saturate(100%) invert(40%) sepia(80%) saturate(500%) hue-rotate(120deg);
+
+}
+
+
+.right-side-footer {
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+}
+.footer-table {
+    width: 100%;
+}
+.footer-table th {
+    font-size: 16px;
+    letter-spacing: 0.2px;
+    font-weight: bold;
+    color: #333333;
+    text-align: start;
+    padding-right: 100px;
+
+}
+.footer-table tr td a { 
+    text-decoration: none;   
+    font-size: 14px;
+    color: #1f2937;
+    padding: 10px 0px;
+}
+.footer-table tr td a:hover{
+    color: #009f7f;
+}
+.footer-table tr td a:focus{
+    color: #009f7f;
+}
+.footer-table .send-email a{
+    width: 85%;
+    display: flex;
+    align-items: center;
+    padding: 0px;
+    gap: 14px;
+    border-radius: 10px;
+    border: 1px solid #D1D5DB;
+    background-color: transparent;
+}
+.footer-table .send-email a:focus{
+    border: 1px solid #009f7f;
+}
+.footer-table tr td a input{
+    padding: 16px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+}
+.footer-table tr td a input:focus{
+    outline: none;
+    /* border: 1px solid #009f7f; */
+}
+.footer-table tr img{
+    width: 16px;
+}
+.footer-bottom p{
+    font-size: 14px;
+    color: #1f2937;
+    margin-top: 50px;
+}
